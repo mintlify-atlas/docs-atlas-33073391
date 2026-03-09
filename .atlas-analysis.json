@@ -1,0 +1,122 @@
+{
+  "projectType": "saas",
+  "projectName": "DashboardLogs",
+  "projectDescription": "AI-powered biometric logging and monitoring platform with dynamic dashboards and intelligent voice assistant",
+  "theme": "aspen",
+  "primaryColor": "#04b4f7",
+  "lightColor": "#050a0d",
+  "darkColor": "#c6c6c7",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": ["introduction", "quickstart", "installation"]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/biometric-logs",
+              "features/statistics-dashboard",
+              "features/event-tracking",
+              "features/diagnostics"
+            ]
+          },
+          {
+            "group": "Santoro AI Assistant",
+            "pages": [
+              "santoro/overview",
+              "santoro/voice-commands",
+              "santoro/gemini-integration",
+              "santoro/configuration"
+            ]
+          },
+          {
+            "group": "User Management",
+            "pages": [
+              "users/authentication",
+              "users/employee-management",
+              "users/invitations",
+              "users/roles-permissions"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/desktop-mode",
+              "guides/mobile-mode",
+              "guides/filters-search",
+              "guides/data-export",
+              "guides/qr-scanner"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": ["api/introduction", "api/authentication"]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/logs",
+              "api/statistics",
+              "api/events",
+              "api/diagnostics",
+              "api/users"
+            ]
+          },
+          {
+            "group": "Services",
+            "pages": [
+              "api/services/auth",
+              "api/services/catalog",
+              "api/services/chart-data",
+              "api/services/export"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "AI-powered voice assistant with Gemini integration",
+    "Real-time biometric log monitoring",
+    "Interactive statistics dashboards with Chart.js",
+    "Event tracking and failure analysis",
+    "Diagnostic tools for biometric validation",
+    "Multi-device support (mobile and desktop modes)",
+    "QR code scanning capabilities",
+    "Data export to PDF and Excel formats",
+    "User and employee management with role-based access",
+    "Advanced filtering and search functionality"
+  ],
+  "publicApiSurface": [
+    "/main/porcentaje-promedio-tipo",
+    "/main/duracion-promedio-funcionalidad",
+    "/main/dispositivos-mas-usados",
+    "/main/eventos-por-mes",
+    "/main/eventos-por-dia",
+    "/main/eventos-por-semana",
+    "/main/eventos-abiertos",
+    "/main/eventos-por-tipo",
+    "/main/usuarios-offline",
+    "/main/usuarios-dispositivos-dia",
+    "/main/eventos-fallidos",
+    "/main/eventos-por-estado",
+    "/main/validados-tflite",
+    "/main/porcentaje-offline",
+    "/main/tiempo-respuesta-promedio",
+    "/main/oval-alineado",
+    "SantoroAI.inicializar()",
+    "SantoroAI.procesarComandoVoz()",
+    "santoroActionController.ejecutarAccion()",
+    "santoroRouterController.navegar()",
+    "santoroVoiceService.iniciar()"
+  ]
+}
